@@ -1,1 +1,1 @@
-Welcome to the hypergravity wiki!
+[Capturing key presses on various operating systems](https://github.com/krzema12/hypergravity/wiki/Capturing-key-presses-on-various-operating-systems)
